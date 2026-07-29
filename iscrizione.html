@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Catalogo Eventi</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="chi-siamo.html">Chi siamo</a></li>
+          <li><a href="eventi.php">Eventi</a></li>
+          <li><a href="iscrizione.html">Iscriviti</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <h2>Iscriviti a un evento</h2>
+    <form action="iscrivi.php" method="POST" class="contact-form">
+      <div class="form-group">
+        <label for="nome">Nome</label
+        ><input
+          type="text"
+          id="nome"
+          name="nome"
+          placeholder="Il tuo nome"
+          required
+        />
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label
+        ><input
+          type="text"
+          id="email"
+          name="email"
+          placeholder="La tua email"
+          required
+        />
+      </div>
+      <div class="form-group">
+        <label for="evento_id">Evento</label>
+        <select name="evento_id" id="evento_id" required>
+          <option value="1">Serata di poesia contemporanea</option>
+          <option value="2">Mostra fotografica: Volti della città</option>
+          <option value="3">Concerto acustico al tramonto</option>
+          <option value="4">Laboratorio di scrittura creativa</option>
+          <option value="5">Proiezione cinema d'essai</option>
+        </select>
+      </div>
+      <button type="submit" class="btn">Invia iscrizione</button>
+    </form>
+    <footer class="site-footer">
+      <p>Catalogo Eventi - Esercitazione finale Modulo A</p>
+    </footer>
+  </body>
+</html>
