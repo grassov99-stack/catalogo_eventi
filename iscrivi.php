@@ -10,7 +10,7 @@
   //   name="email"     → email dell'iscritto
   //   name="evento_id" → id dell'evento scelto (da un tag <select>)
 
-  include "db-config/db-config.php";
+  include "config/db-config.php";
 
   // Legge i dati inviati dal form
   $nome = $_POST["nome"] ?? "";

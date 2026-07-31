@@ -7,7 +7,7 @@
 
   $db_host = "localhost";
   $db_user = "root";
-  $db_password = "fabio";              // ← INSERISCI QUI LA TUA PASSWORD DI ROOT
+  $db_password = "Valeriavaleria";              // ← INSERISCI QUI LA TUA PASSWORD DI ROOT
   $db_name = "catalogo_eventi";
 
   $conn = new mysqli($db_host, $db_user, $db_password, $db_name);
